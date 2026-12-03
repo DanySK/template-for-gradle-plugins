@@ -25,7 +25,7 @@ class ProjectInfo {
     val longName = "Template for Gradle Plugins"
     val website = "https://github.com/DanySK/$name"
     val vcsUrl = "$website.git"
-    val scm = "scm:git:$website.git"
+    val scm = "scm:git:$vcsUrl"
     val pluginImplementationClass = "$group.template.HelloGradle"
     val tags = listOf("template", "kickstart", "example")
 }
@@ -78,10 +78,7 @@ tasks.withType<Test>().configureEach {
         showStandardStreams = true
         showCauses = true
         showStackTraces = true
-        events(
-            *org.gradle.api.tasks.testing.logging.TestLogEvent
-                .values(),
-        )
+        events(*org.gradle.api.tasks.testing.logging.TestLogEvent.values())
         exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL
     }
 }
@@ -125,14 +122,14 @@ publishOnCentral {
 
 gradlePlugin {
     plugins {
-        website.set(info.website)
-        vcsUrl.set(info.vcsUrl)
+        website = info.website
+        vcsUrl= info.vcsUrl
         create("") {
             id = "$group.${project.name}"
             displayName = info.longName
             description = project.description
             implementationClass = info.pluginImplementationClass
-            tags.set(info.tags)
+            tags = info.tags
         }
     }
 }
