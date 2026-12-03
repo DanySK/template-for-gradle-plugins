@@ -1,3 +1,18 @@
+## [2.1.20](https://github.com/DanySK/template-for-gradle-plugins/compare/2.1.19...2.1.20) (2026-12-03)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.3 ([#1690](https://github.com/DanySK/template-for-gradle-plugins/issues/1690)) ([6a4d87e](https://github.com/DanySK/template-for-gradle-plugins/commit/6a4d87e2db64ec0367bdfea33b73d2f9b373bbe3))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#1689](https://github.com/DanySK/template-for-gradle-plugins/issues/1689)) ([2d4f86c](https://github.com/DanySK/template-for-gradle-plugins/commit/2d4f86cb8aa07330cb0a533a5bf4c3321ab9a6d2))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1691](https://github.com/DanySK/template-for-gradle-plugins/issues/1691)) ([82a1bc1](https://github.com/DanySK/template-for-gradle-plugins/commit/82a1bc1f72e049c9a50e0fadb8b44165d30a544b))
+
+### General maintenance
+
+* add a LICENSE (MIT) ([b6ad905](https://github.com/DanySK/template-for-gradle-plugins/commit/b6ad905004852527bf2352b69270df0a5c792b24))
+
 ## [2.1.19](https://github.com/DanySK/template-for-gradle-plugins/compare/2.1.18...2.1.19) (2026-11-20)
 
 ### Dependency updates
