@@ -1,0 +1,1401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<verification-metadata xmlns="https://schema.gradle.org/dependency-verification" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://schema.gradle.org/dependency-verification https://schema.gradle.org/dependency-verification/dependency-verification-1.4.xsd">
+   <configuration>
+      <verify-metadata>true</verify-metadata>
+      <verify-signatures>true</verify-signatures>
+      <ignored-keys>
+         <ignored-key id="07D3516820BCF6B1" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="0C0A9468268C79AE" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="10066A9707090CF9" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="15C71C0A4E0B8EDD" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="16B170B5BF01BF38" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="1EDDE931C162866D" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="2A742740E08E7F8D" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="2C7B12F2A511E325" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="340B090F727518D8" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="3D002DBC5EA9615F" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="479D601F3A7B5C1A" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="4D1670765EF90EAB" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="51FBF517CE6D6B80" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="55C7E5E701832382" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="6329ADE2B25B244B" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="66D68DAA073BE985" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="6A65176A0FB1CD0B" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="84E913A8E3A748C0" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="8611CD28F472E006" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="86FDC7E2A11262CB" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="8D7F1BEC1E2ECAE7" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="8E1AD594207B7FB2" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="995EFBF4A3D20BEB" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="9A259C7EE636C5ED" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="9EB80E92EB2135B1" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="A929EA2321FDBF8F" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="AE5A7FB608A0221C" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="B33B071BAEC0050E" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="B77720F9DFFAFE3A" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="BCF4173966770193" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="D9B2DFBD9F3298BA" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="EF25ED2BB284F879" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="F0D0AE433308B042" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="F42E87F9665015C9" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="F5C81DE10A0B8ECC" reason="Key couldn't be downloaded from any key server"/>
+      </ignored-keys>
+      <trusted-keys>
+         <trusted-key id="10F3C7A02ECA55E502BADCF3991EFB94DB91127D" group="org.ow2" name="ow2" version="1.5.1"/>
+         <trusted-key id="13AC2213964ABE1D1C147C0E1939A2520BAB1D90" group="org.freemarker" name="freemarker" version="2.3.35"/>
+         <trusted-key id="19BEAB2D799C020F17C69126B16698A4ADF4D638" group="org.checkerframework" name="checker-qual"/>
+         <trusted-key id="1BD97A6A154E7810EE0BC832E2F38302C8075E3D" group="org.gradle.toolchains" name="foojay-resolver" version="1.0.0"/>
+         <trusted-key id="1D85469D8559C2E1DF5F925131D2D79DF7E85DD3" group="org.jcommander" name="jcommander" version="1.85"/>
+         <trusted-key id="1E046C19ED2873D8C08AF7B8A0632691B78E3422" group="net.sourceforge.pmd"/>
+         <trusted-key id="1F47744C9B6E14F2049C2857F1F111AF65925306" group="io.github.classgraph" name="classgraph" version="4.8.186"/>
+         <trusted-key id="1FA868A348719E88B6D0DE24C03EF1D7D692BCFF" group="org.scala-lang" name="scala-reflect" version="2.13.10"/>
+         <trusted-key id="28118C070CB22A0175A2E8D43D12CA2AC19F3181">
+            <trusting group="org.codehaus.woodstox"/>
+            <trusting group="^com[.]fasterxml($|([.].*))" regex="true"/>
+         </trusted-key>
+         <trusted-key id="2A5E8B338438CAC7033F9D8FB8A045C0A6EC398E" group="org.scala-lang" name="scala-library" version="2.13.18"/>
+         <trusted-key id="2E92113263FC31C74CCBAAB20E91C2DE43B72BB1" group="org.ec4j.core"/>
+         <trusted-key id="33FD4BFD33554634053D73C0C2148900BCD3C2AF" group="^org[.]jetbrains($|([.].*))" regex="true"/>
+         <trusted-key id="3511337E3D2C60D921F374EB8C53553666BD3702" group="org.scala-lang.modules" name="scala-collection-compat_2.13" version="2.8.1"/>
+         <trusted-key id="41CD49B4EF5876F9E9F691DABAC30622339994C4" group="org.jspecify" name="jspecify" version="1.0.1"/>
+         <trusted-key id="420EB944EF81C8C2B7ADA7A8D36A33BB3F44EB5F" group="com.github.nawforce"/>
+         <trusted-key id="42F84FEFCC27042638FE9C2A2C552BCF2C08FBBC" group="com.lihaoyi"/>
+         <trusted-key id="44FBDBBC1A00FE414F1C1873586654072EAD6677" group="org.sonatype.oss" name="oss-parent" version="9"/>
+         <trusted-key id="47EB6836245D2D40E89DFB4136D4E9618F3ADAB5" group="io.github.oshai"/>
+         <trusted-key id="5CBA19E56141E78D54BF716F08A4A4958D61FC3D" group="io.kotest"/>
+         <trusted-key id="68AF82B99C3C9ADFE5CA661767AB3C2A8FC5C42E" group="com.github.oowekyala.ooxml" name="nice-xml-messages" version="3.1"/>
+         <trusted-key id="6F538074CCEBF35F28AF9B066A0975F8B1127B83" group="org.jetbrains.kotlin"/>
+         <trusted-key id="752E9EA14C176CD3C80BA2F1B2C4D62BCA86CA0F" group="org.scalameta"/>
+         <trusted-key id="8569C95CADC508B09FE90F3002216ED811210DAA" group="io.github.detekt.sarif4k"/>
+         <trusted-key id="8E3A02905A1AE67E7B0F9ACD3967D4EDA591B991">
+            <trusting group="io.ktor"/>
+            <trusting group="org.jetbrains.kotlinx"/>
+         </trusted-key>
+         <trusted-key id="8F0D3BA7045AA84F4FCCA81866DB4638D2A8A7E9" group="com.lihaoyi"/>
+         <trusted-key id="98465301A4939C0279F2E847D89D05374952262B" group="org.jetbrains.dokka"/>
+         <trusted-key id="A413F67D71BEEC23ADD0CE0ACB43338E060CF9FA" group="org.jacoco"/>
+         <trusted-key id="A5BD02B93E7A40482EB1D66A5F69AD087600B22C" group="org.ow2.asm"/>
+         <trusted-key id="A7892505CF1A58076453E52D7999BEFBA1039E8B" group="net.bytebuddy"/>
+         <trusted-key id="AA417737BD805456DB3CBDDE6601E5C08DCCBB96" group="info.picocli" name="picocli" version="4.7.7"/>
+         <trusted-key id="BDB5FA4FE719D787FB3D3197F6D4A1D411E9D1AE" group="com.google.guava"/>
+         <trusted-key id="C478A820AD150412FF2860C563426A08B91ED6B0" group="org.scala-lang.modules"/>
+         <trusted-key id="C642C34710EBB0393E61DAA321B33BA4C47F8117" group="me.tongfei" name="progressbar" version="0.10.2"/>
+         <trusted-key id="C7BE5BCC9FEC15518CFDA882B0F3710FA64900E7" group="com.google.code.gson"/>
+         <trusted-key id="CE9DB5F338D71B7493EF1D9BB717998EA3A25E91" group="org.danilopianini"/>
+         <trusted-key id="D477D51812E692011DB11E66A6EA2E2BF22E0543" group="io.github.java-diff-utils"/>
+         <trusted-key id="D53C5C58A3E173D18AEDF6E993450DF2DF9A3FA3" group="com.github.adangel" name="summit-ast" version="3.1.0"/>
+         <trusted-key id="DE04A18FD7024FA9CCA183E3F7C1FF6C8EF05D39" group="com.mohamedrejeb.ksoup"/>
+         <trusted-key id="E0D98C5FD55A8AF232290E58DEE12B9896F97E34" group="org.pcollections" name="pcollections" version="4.0.2"/>
+         <trusted-key id="E7DC75FC24FB3C8DFE8086AD3D5839A2262CBBFB" group="org.jetbrains.kotlinx"/>
+         <trusted-key id="E9AF5293C334C7C0B583227D2F45F85CDF082E68" group="org.mozilla" name="rhino" version="1.7.15.1"/>
+         <trusted-key id="EE0CA873074092F806F59B65D364ABAA39A47320" group="com.google.errorprone"/>
+         <trusted-key id="F4DD59C90148BDC52BEB90A4530AA5F25C25011F" group="org.apache.commons"/>
+         <trusted-key id="FA77DCFEF2EE6EB2DEBEDD2C012579464D01C06A" group="^org[.]apache($|([.].*))" regex="true"/>
+         <trusted-key id="FF6E2C001948C5F2F38B0CC385911F425EC61B51">
+            <trusting group="org.apiguardian"/>
+            <trusting group="org.opentest4j"/>
+            <trusting group="^org[.]junit($|([.].*))" regex="true"/>
+         </trusted-key>
+      </trusted-keys>
+   </configuration>
+   <components>
+      <component group="ch.qos.logback" name="logback-classic" version="1.3.16">
+         <artifact name="logback-classic-1.3.16.jar">
+            <sha256 value="3f63cbc593b91670f75890ab256aa47c123a9b125185939a272c720ca1417c2c" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="logback-classic-1.3.16.pom">
+            <sha256 value="ce1b4f5896e3e5cc747e1673a6efc937544d429cf264ac445ea2ca89d76fb32c" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="ch.qos.logback" name="logback-core" version="1.3.16">
+         <artifact name="logback-core-1.3.16.jar">
+            <sha256 value="f153c7d582ad19219c906dd728df335232790663f5b3d2db187ac83d9e5a3b8b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="logback-core-1.3.16.pom">
+            <sha256 value="d6c710b1f4812bf5ea77fcbe228ce07bd1a2ee80306814d79bd93366b22e4153" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="ch.qos.logback" name="logback-parent" version="1.3.16">
+         <artifact name="logback-parent-1.3.16.pom">
+            <sha256 value="8c4379286e75397fdce84170066a8670a94748ce2d8b99e90f5860fee7c27173" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.dorongold.plugins" name="task-tree" version="4.0.2">
+         <artifact name="task-tree-4.0.2.jar">
+            <sha256 value="d546e9c6a89b77723e5a0480bc65338bd693eb244ab8d9e7acbe329156824e0c" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+         <artifact name="task-tree-4.0.2.module">
+            <sha256 value="5909b8b9f2d490a732aa24ee3e5d7ad72874f6c9996707de9c794c223441e5d0" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="com.dorongold.task-tree" name="com.dorongold.task-tree.gradle.plugin" version="4.0.2">
+         <artifact name="com.dorongold.task-tree.gradle.plugin-4.0.2.pom">
+            <sha256 value="12032c7880eafe023cdbcebd9904275b3aa8c4aaab8e4957a64bcc40faecd873" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml" name="oss-parent" version="41">
+         <artifact name="oss-parent-41.pom">
+            <sha256 value="af650fa4dd400bc5769320bcef08ed93813f349cabe8213d469acafbbd945d8a" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml" name="oss-parent" version="68">
+         <artifact name="oss-parent-68.pom">
+            <sha256 value="25eafd96dae242b6b5a7108f55b2c14015b828daa5abe234289fd6e774a1ce57" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml" name="oss-parent" version="79">
+         <artifact name="oss-parent-79.pom">
+            <sha256 value="9206b7dd67fb138036576c3dfca947a2a8f3e2c4d2d9c1f2d1dea519b3a4dae1" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson" name="jackson-base" version="2.12.2">
+         <artifact name="jackson-base-2.12.2.pom">
+            <sha256 value="13812506ab35e79bdea275945367d437eb29ef1aea9a0cb8480ef46dbec86b01" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson" name="jackson-bom" version="2.12.2">
+         <artifact name="jackson-bom-2.12.2.pom">
+            <sha256 value="49a20b0dadb2761e51b104edfd02d3403a29d9c031dfeac00b1dca9fb70ad11c" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson" name="jackson-bom" version="2.22.2">
+         <artifact name="jackson-bom-2.22.2.pom">
+            <sha256 value="a93ad5b8462f8d5920b128647a9b9f236342b4fd4e71287da9f7187fd8642f02" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson" name="jackson-parent" version="2.12">
+         <artifact name="jackson-parent-2.12.pom">
+            <sha256 value="62aa1c1679ade09f173dbf1b6c32d35c55e75800238fd5e48f13aa4337c0875b" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson" name="jackson-parent" version="2.22">
+         <artifact name="jackson-parent-2.22.pom">
+            <sha256 value="7d45a7efb69df207bed7cc54b87a0bb012f10952c095570a273b49485da0d129" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.core" name="jackson-annotations" version="2.12.2">
+         <artifact name="jackson-annotations-2.12.2.jar">
+            <sha256 value="558561786c071af202e849b6ae3d39c87ed417ecc83d45e398c12eb3bffa557b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jackson-annotations-2.12.2.module">
+            <sha256 value="cb83fdea6531086cee8f5c82ae07e59285528a0979c3c404b9b9a9c1d275dc6a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.core" name="jackson-annotations" version="2.22">
+         <artifact name="jackson-annotations-2.22.module">
+            <sha256 value="3d22704448e98dfd578c5df5646dd0a98aec04080b08a3245cf8beb8a25dcb5d" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.core" name="jackson-core" version="2.12.2">
+         <artifact name="jackson-core-2.12.2.jar">
+            <sha256 value="7883331763729b72735fdd8a117f32eb7d22695babfb37cc99df8392c196efc3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jackson-core-2.12.2.module">
+            <sha256 value="f54c0ced1291e13957cc5b0eeb50ca974387ab7aab1ad77fdbb861cb792058ae" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.core" name="jackson-core" version="2.22.2">
+         <artifact name="jackson-core-2.22.2.module">
+            <sha256 value="887d785bff6f964c554b339bf0f0da008e0618cd20ade3c3e56c68ed2c674e9d" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.core" name="jackson-databind" version="2.12.2">
+         <artifact name="jackson-databind-2.12.2.jar">
+            <sha256 value="c4002f861d8d33f3202bf8effabb53acc320c5276cc50c1bfaae73c36ce8db32" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jackson-databind-2.12.2.module">
+            <sha256 value="367fba881bea147af8c21d61a05b09c69163580e5157e8605ed3cebdc9f1d0cb" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.core" name="jackson-databind" version="2.22.2">
+         <artifact name="jackson-databind-2.22.2.module">
+            <sha256 value="a1ec25addcc3f5d5aaae8f702bd72926ab5753170e8a4b1d9c9024ce902400a2" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.dataformat" name="jackson-dataformat-xml" version="2.22.2">
+         <artifact name="jackson-dataformat-xml-2.22.2.module">
+            <sha256 value="e760d6f53c5c0c901dc2fc2299380b04fa480f6011eb88e7cd6c57c6353b5c2c" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.datatype" name="jackson-datatype-jsr310" version="2.12.2">
+         <artifact name="jackson-datatype-jsr310-2.12.2.jar">
+            <sha256 value="914dd4e9a859d0317ee15a223fe5064c1dbadc5a09621289fc37c13d8deb06cb" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jackson-datatype-jsr310-2.12.2.module">
+            <sha256 value="542179b04a2a60bfb4f9e75ee9c247eca0c9071dd7383d61cf3965e490ee7fe2" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.module" name="jackson-module-kotlin" version="2.12.2">
+         <artifact name="jackson-module-kotlin-2.12.2.jar">
+            <sha256 value="f6e4d95398f8de76911c3208b7813b392514be43ab72d4a3057c31b1d9fcecd4" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jackson-module-kotlin-2.12.2.module">
+            <sha256 value="1fd1ef7d672343a927838557d8c6f80f696f19e037f27d3411baa54d4b0eb7cc" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.module" name="jackson-module-kotlin" version="2.22.2">
+         <artifact name="jackson-module-kotlin-2.22.2.module">
+            <sha256 value="4adc5b99d50d1810453164362c02af7c58c6db5bef344a6a9accf6de1dd61bf3" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.jackson.module" name="jackson-modules-java8" version="2.12.2">
+         <artifact name="jackson-modules-java8-2.12.2.pom">
+            <sha256 value="4c6efc479ac0865d5c446fab6b735e8dc57cf2f882a1b4d1d7f5511c2daca1dc" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.fasterxml.woodstox" name="woodstox-core" version="7.2.0">
+         <artifact name="woodstox-core-7.2.0.pom">
+            <sha256 value="24a55f1439060131dfd62943245bfdf79c536ae4372fef5f9446b8a0121a3945" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="com.github.ajalt.clikt" name="clikt" version="5.0.3">
+         <artifact name="clikt-5.0.3.module">
+            <sha256 value="bcd34f1d3c467efab516ea22a9e79acc3f12449c4897f0c5eac182127322cec6" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.github.ajalt.clikt" name="clikt-jvm" version="5.0.3">
+         <artifact name="clikt-jvm-5.0.3.module">
+            <sha256 value="9d29b627e9759912e127eafbd77e8601871eba5eaa52d84c81750a898202f177" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="clikt-mordant-jvm-sources.jar">
+            <sha256 value="42e19164ac1058a8f86f5929bad928d749e96376c5e58499924f441fff67f714" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.github.ben-manes.caffeine" name="caffeine" version="2.9.3">
+         <artifact name="caffeine-2.9.3.jar">
+            <sha256 value="1e0a7bbef1dd791653143f3f05d0e489934bf5481e58a87c9e619cd46b68729b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="caffeine-2.9.3.module">
+            <sha256 value="27dfd34ad6656990d3c73176344b0991f2c82709fab30709b3ddea8fa3003070" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.github.pathikrit" name="better-files_2.13" version="3.9.2">
+         <artifact name="better-files_2.13-3.9.2.jar">
+            <sha256 value="ba44cdde78320ea3800a8e99b5b3d0f3fc3bab0a9e9962c653b016d06e396022" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="better-files_2.13-3.9.2.pom">
+            <sha256 value="ad724a524dbb618d35f5bea7271faff9b2d4ca765f1d1b1f8da1d832807e549a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.google.errorprone" name="error_prone_annotations" version="2.10.0">
+         <artifact name="error_prone_annotations-2.10.0.jar">
+            <sha256 value="a249d4d25dfb86d41e6c82fc335df580189f0c9feeabdc53233fc1e5060724a1" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="error_prone_annotations-2.10.0.pom">
+            <sha256 value="d680dc9f578a77a6dcd992b2c3250eb168a7214cf27f8f0cac1f06526710c0cc" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.google.errorprone" name="error_prone_parent" version="2.10.0">
+         <artifact name="error_prone_parent-2.10.0.pom">
+            <sha256 value="07891a87c490f900c12097bee95ec1cb6e071c8a7df810666387e0c772f089fa" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.google.guava" name="guava-parent" version="26.0-android">
+         <artifact name="guava-parent-26.0-android.pom">
+            <pgp value="694621A7227D8D5289699830ABE9F3126BB741C1"/>
+         </artifact>
+      </component>
+      <component group="com.google.j2objc" name="j2objc-annotations" version="3.1">
+         <artifact name="j2objc-annotations-3.1.jar">
+            <sha256 value="84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="j2objc-annotations-3.1.pom">
+            <sha256 value="14570838500034fc1b47c8205ce1c9d6b255c1ccdd2d1afdcdcbf75e89b24a33" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.gradle" name="develocity-gradle-plugin" version="4.6.1">
+         <artifact name="develocity-gradle-plugin-4.6.1.jar">
+            <sha256 value="fb61c937faae81a533da88e538b2429b57966b00c047603580091f484d1e870e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="develocity-gradle-plugin-4.6.1.module">
+            <sha256 value="91ea35b08f468e093d0e7e16414be5481d723855b97d686ca5fbbbf6013ee114" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.gradle.develocity" name="com.gradle.develocity.gradle.plugin" version="4.6.1">
+         <artifact name="com.gradle.develocity.gradle.plugin-4.6.1.pom">
+            <sha256 value="19327f68f212db14a5fc2697e0dc5f8c998d96d5e4dd8750f8038e50ebb59f99" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="com.gradle.plugin-publish" name="com.gradle.plugin-publish.gradle.plugin" version="2.2.1">
+         <artifact name="com.gradle.plugin-publish.gradle.plugin-2.2.1.pom">
+            <sha256 value="a8293c6fc030ef72eef63b4faf6c45ec6947298b7c74f59a76d139b8360343ac" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="com.gradle.publish" name="plugin-publish-plugin" version="2.2.1">
+         <artifact name="plugin-publish-plugin-2.2.1.jar">
+            <sha256 value="e230513bd745821e45345b25b8a8b3bc72afdac125fd92c9ad734204ffdb7a5f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="plugin-publish-plugin-2.2.1.module">
+            <sha256 value="83cd6e7eb873bc28ae5c7cf798158b31b8e3b78b5bc61d7820b7fb33510b20b1" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli" version="1.8.0">
+         <artifact name="ktlint-cli-1.8.0.jar">
+            <sha256 value="eb540f5ad442ba0b3392c7947c87929dab709ac056fdde7e300beaffcb86e243" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-1.8.0.module">
+            <sha256 value="a29ec35e8faddd8ab113950cbe72337392581e3cdbdd46da64fb33f0d4077781" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-baseline" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-baseline-1.8.0.jar">
+            <sha256 value="be11607d9cebcc1456ab6ccb2578484c0f63c0288ad0fff278813d7251b8f6ed" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-baseline-1.8.0.module">
+            <sha256 value="c16fded5c8eccb58c292ed1bb9302e1f243e6157eb64c0620b2aba622e51892a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-checkstyle" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-checkstyle-1.8.0.jar">
+            <sha256 value="c8c0789cf5e146d9bf8f57b1e8d1af928f1eac5653a4fbc0ccfcbe5d7906e427" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-checkstyle-1.8.0.module">
+            <sha256 value="4b837416a53a0f453429071677b63f7a7fe81cd1f658163b133a3cfacb29bc34" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-core" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-core-1.8.0.jar">
+            <sha256 value="554d980c1e8b0afd6404dcc77e6022e0466273d1300fda5a6d25a85759cbafaa" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-core-1.8.0.module">
+            <sha256 value="2a0bd9fb10b7b830988fb75f21a52bbf255a3938ee7494da3590cc8cced20fd8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-format" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-format-1.8.0.jar">
+            <sha256 value="0f6639379e3341ffea2ca6aff2b72e904e778cdcba31f885edb412270e591bb8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-format-1.8.0.module">
+            <sha256 value="924571db59ee6337eeb7a3787fa5b9557406f8644abfdfd82b26501a21ce5d3b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-html" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-html-1.8.0.jar">
+            <sha256 value="9c45e72d24ae81b2b1c028fcf95c8d8f914a050fcf6029e2d4c2cd9c55340d72" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-html-1.8.0.module">
+            <sha256 value="b75b0cd1d541a26094b03b108108f931ba5574add02feba6af749de9a1deeb76" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-json" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-json-1.8.0.jar">
+            <sha256 value="115db6ad3a6eb18b33bb44a0f7b8dc7639b429ba1fa4fc39863d163a3003efb5" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-json-1.8.0.module">
+            <sha256 value="5bd8bc7bd28e97277d23fc5bfe8e69b8346020a661a06e8fb8ede60774f207a1" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-plain" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-plain-1.8.0.jar">
+            <sha256 value="05bd03b465fe6bfe885777adf8c251bfe6ddc004086dbfcdfacb0061936b111d" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-plain-1.8.0.module">
+            <sha256 value="d43f166867df16e3e4e34553f648b131d9899a1496d31fc54904960dff76ed61" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-plain-summary" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-plain-summary-1.8.0.jar">
+            <sha256 value="003eb83d33467f43bf32b6cb7390d387a823301344fd0705750f9cf4fa42fb28" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-plain-summary-1.8.0.module">
+            <sha256 value="77ba7f96d43235f838801434fbd478b412f7a831c71ade93537c2e3e535cf723" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-reporter-sarif" version="1.8.0">
+         <artifact name="ktlint-cli-reporter-sarif-1.8.0.jar">
+            <sha256 value="8dd41428e258947f9731e7c14f80b795b7d19321c3b4f8eac7549dc335824f35" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-reporter-sarif-1.8.0.module">
+            <sha256 value="c196d3941cef0f7ded4e039663737e9d07170c08ab65166e458ee60d3c341c0e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-cli-ruleset-core" version="1.8.0">
+         <artifact name="ktlint-cli-ruleset-core-1.8.0.jar">
+            <sha256 value="3cde07dd36b3d2b0ad9bf6320a15d74a1d16999361a2943ec89a77035f88cef8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-cli-ruleset-core-1.8.0.module">
+            <sha256 value="1e9a8929286b70df5031f4c9b184f5281b7f485a8526a83ddf0230e0dcd098dc" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-logger" version="1.8.0">
+         <artifact name="ktlint-logger-1.8.0.jar">
+            <sha256 value="323a2587bc5d658acac2ab84081be1a91ec272447ddae23e889ffeeea03a6a19" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-logger-1.8.0.module">
+            <sha256 value="e9da3f7a328bbc462fde7cee131a2a0d016c93742aa2cc18754485a7d711b092" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-rule-engine" version="1.8.0">
+         <artifact name="ktlint-rule-engine-1.8.0.jar">
+            <sha256 value="26b2bc7b840dad219d56a276f11fe4a39c35e567a061d719a50914b30f403772" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-rule-engine-1.8.0.module">
+            <sha256 value="7205b1e050a238c76ea4da47402a167aa475e8496f8cc93cf399ecd574423f5e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-rule-engine-core" version="1.8.0">
+         <artifact name="ktlint-rule-engine-core-1.8.0.jar">
+            <sha256 value="bd99dbc888be66aea31db45f4dce5ca56f465afbf02fee639bd2346d2cd864ec" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-rule-engine-core-1.8.0.module">
+            <sha256 value="de58adb4577f90143d1b2bf8f621e6840b6ce2890bc21c149c965d935cfcb1d9" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.pinterest.ktlint" name="ktlint-ruleset-standard" version="1.8.0">
+         <artifact name="ktlint-ruleset-standard-1.8.0.jar">
+            <sha256 value="82972b4cb2e9cd682840061b2de9d342044846f0d816ecc58f50958824760d69" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="ktlint-ruleset-standard-1.8.0.module">
+            <sha256 value="2199ababa34b50992b7b3fc20dc139f68fb16bdf4ff6a6f83cd7976816b95831" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.uchuhimo" name="konf-core" version="1.1.2">
+         <artifact name="konf-core-1.1.2.jar">
+            <sha256 value="9a6076d2b57a260617209fbc1c1c937fda1bbbdd2586466e51ecfaf94c689fb3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="konf-core-1.1.2.module">
+            <sha256 value="c9237afff0f0bbef894357b89d1549e0d51ffa976408848c3ceda44d50ec24e6" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="com.uchuhimo" name="konf-yaml" version="1.1.2">
+         <artifact name="konf-yaml-1.1.2.jar">
+            <sha256 value="c1c1d0884e9e6b48096452615c15ff3e9e0c9010040bf8662c74a1c9f065c89a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="konf-yaml-1.1.2.module">
+            <sha256 value="6f83f73a6e968b8066819e659d5bbad39cf4def61c89bc5b5060626bd3b8b866" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="de.aaschmid" name="gradle-cpd-plugin" version="3.5">
+         <artifact name="gradle-cpd-plugin-3.5.jar">
+            <sha256 value="9e614d8ba8130c4c6b21205109f8c791f28d7afc88aa0312bde842198d4ab764" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+         <artifact name="gradle-cpd-plugin-3.5.pom">
+            <sha256 value="e5a9006ee91c666017258ec583a15234eed25f7854b8cb45c9e136c88bc803fe" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-api" version="2.0.0-alpha.6">
+         <artifact name="detekt-api-2.0.0-alpha.6.jar">
+            <sha256 value="8f0034fee79fc86200a8e0fcfe2ff4e79853d58a5bc86201884e613e0f75b022" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-api-2.0.0-alpha.6.module">
+            <sha256 value="383521e327f31baf3511e08499e7f5a7b8cbb4e9605e346c57d3fe91047a9050" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-cli" version="2.0.0-alpha.6">
+         <artifact name="detekt-cli-2.0.0-alpha.6.jar">
+            <sha256 value="b721be68c1cf6ffc6be9cf38dd554ec3865622a51164e3385e7602e532e0b67e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-cli-2.0.0-alpha.6.module">
+            <sha256 value="ed449e593a8704beaad39d8e5ee60e9fea1fbf4da09075c856c42e368b3654c1" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-core" version="2.0.0-alpha.6">
+         <artifact name="detekt-core-2.0.0-alpha.6.jar">
+            <sha256 value="8af995b6a4e164827eb227660d8d9486b596d6bd5d708bb30cb8d6f5ab5bb697" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-core-2.0.0-alpha.6.module">
+            <sha256 value="e3e25b1a0ad7f384f05cfc7d4dce8604c097490d94a352b8a2a35acf4bbaf04e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-gradle-plugin" version="2.0.0-alpha.6">
+         <artifact name="detekt-gradle-plugin-2.0.0-alpha.6.jar">
+            <sha256 value="fdb03af32bc409fa78ce89aedfe992e5f2145435207ccd1bf4e01200654dec89" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-gradle-plugin-2.0.0-alpha.6.module">
+            <sha256 value="a3509645910ece333ae9816026dec37c4f4d04adbd09989be7faa9e9ebe9fd81" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-kotlin-analysis-api" version="2.0.0-alpha.6">
+         <artifact name="detekt-kotlin-analysis-api-2.0.0-alpha.6.jar">
+            <sha256 value="b0dffe98e07832202d19c0cbb2a2402e3a18580a054fe06165aaffc83996b2f6" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-kotlin-analysis-api-2.0.0-alpha.6.module">
+            <sha256 value="fc66470def3fca5387438cd1ca0f0455ff139cb124afeba8fd23eaa9247dd363" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-kotlin-analysis-api-standalone" version="2.0.0-alpha.6">
+         <artifact name="detekt-kotlin-analysis-api-standalone-2.0.0-alpha.6.jar">
+            <sha256 value="08fe542ba4b1552af778549035589e55540b5d167072c3c26b33918fbcfe349b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-kotlin-analysis-api-standalone-2.0.0-alpha.6.module">
+            <sha256 value="2efc38eaad67c077fadd949691ba2244d045f4274f575121a4aa7a7b26e0d491" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-metrics" version="2.0.0-alpha.6">
+         <artifact name="detekt-metrics-2.0.0-alpha.6.jar">
+            <sha256 value="e7966d514b40dabc8f5b485fd75d64b4dd61fd9c2506fc5be6126a6c9ed84761" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-metrics-2.0.0-alpha.6.module">
+            <sha256 value="b5d269ee1ec39b195a0d92e3ff41ce52746eb7820ec440f7543adde375fd0e49" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-parser" version="2.0.0-alpha.6">
+         <artifact name="detekt-parser-2.0.0-alpha.6.jar">
+            <sha256 value="cbd3e36e3542f56621890f38e788a32585f7f205faad30310efb41af20deb336" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-parser-2.0.0-alpha.6.module">
+            <sha256 value="d6fb2236961bf052c14b0c52300d34ad60d01e146cb481a78a7a1b61a0bac135" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-psi-utils" version="2.0.0-alpha.6">
+         <artifact name="detekt-psi-utils-2.0.0-alpha.6.jar">
+            <sha256 value="2a840710986d98b100b9ebc474b15a699e186440194a7b3a08b692e9668f668c" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-psi-utils-2.0.0-alpha.6.module">
+            <sha256 value="33eafe4f42a8088175d608f776b6eac8213f2f43db53908146e7828b5a693e6a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-report-checkstyle" version="2.0.0-alpha.6">
+         <artifact name="detekt-report-checkstyle-2.0.0-alpha.6.jar">
+            <sha256 value="d7c711544a1a0d36b853f0adde3a11eb6a71fe2b9aa8ce59a022d96b8e92ce71" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-report-checkstyle-2.0.0-alpha.6.module">
+            <sha256 value="42fd73ddc3f38d9ac588724e29f95555c4bcf3f444c09aee3f43ebd155efd052" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-report-html" version="2.0.0-alpha.6">
+         <artifact name="detekt-report-html-2.0.0-alpha.6.jar">
+            <sha256 value="e1a8169b0b0bfafdaf73424c2a4047b4ffa617162b55f30c5e715ec564cc5e3f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-report-html-2.0.0-alpha.6.module">
+            <sha256 value="37b88b99e8c5a1c1c57590100775da04cd0b51b6552dc69e21516c156303b49c" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-report-markdown" version="2.0.0-alpha.6">
+         <artifact name="detekt-report-markdown-2.0.0-alpha.6.jar">
+            <sha256 value="72caa38a2817a861bb835b418e4d0a1a4010293dad978e78f90ac76ac87476a2" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-report-markdown-2.0.0-alpha.6.module">
+            <sha256 value="7abeb521ae51609ed66b9cf4920d1fd697611dd36ab65937c04c7fd8e2aa6ba8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-report-sarif" version="2.0.0-alpha.6">
+         <artifact name="detekt-report-sarif-2.0.0-alpha.6.jar">
+            <sha256 value="d5399be3d48401a0ce5eeafb717acb6c8380fc4fae845625e5be42657d07259e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-report-sarif-2.0.0-alpha.6.module">
+            <sha256 value="07a2aece7833eab4751dee280151e7be1854efc5cffc1e1499d12ccc8b964329" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-2.0.0-alpha.6.jar">
+            <sha256 value="c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-2.0.0-alpha.6.module">
+            <sha256 value="04fc97c6567e24e963559ac744b2f295abd00489d104894108359e6a1b35e63b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-comments" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-comments-2.0.0-alpha.6.jar">
+            <sha256 value="db8ee70c4f1a70b55d7e0ad5a7adcde0eb85b5cc1e345296cdf9b01aa2336a0e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-comments-2.0.0-alpha.6.module">
+            <sha256 value="c132fe204033505b29860c022ebed1fea5368d29b3b9dac4d4afccf63f091260" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-complexity" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-complexity-2.0.0-alpha.6.jar">
+            <sha256 value="d392170d4c52d0790f61a6298004e7b3f5b01df9fe99c4db2df110d7d1c78e8a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-complexity-2.0.0-alpha.6.module">
+            <sha256 value="fd16eed6348923ce480c8d469283113e545a95e1acaa28e97228f1a51b920c2b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-coroutines" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-coroutines-2.0.0-alpha.6.jar">
+            <sha256 value="f827aeaf7cec376c469e85ee07621fe5b86e2e578f0c796a97d2465f81acb94a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-coroutines-2.0.0-alpha.6.module">
+            <sha256 value="1b21c21203ce64999247e04b249c94515dea47309ad8fcd78bdc19345d7d1f42" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-empty-blocks" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-empty-blocks-2.0.0-alpha.6.jar">
+            <sha256 value="ba4567ee229fd411a952d6c62f445b17469a844190b5b9caa7e2b833fcf85cf1" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-empty-blocks-2.0.0-alpha.6.module">
+            <sha256 value="19f22c360ff2a9a9427afb1b9609c9b3108922a54d782793e1dc553a28115ff9" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-exceptions" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-exceptions-2.0.0-alpha.6.jar">
+            <sha256 value="e1db7894d72e7ce3b0cacf595beece178e9427d2550597d17e8c302ea2405850" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-exceptions-2.0.0-alpha.6.module">
+            <sha256 value="b0b332dd6ce7d3c00b7462a43cd38ed0adbda45be1064cb41e2f3521ca67598e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-naming" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-naming-2.0.0-alpha.6.jar">
+            <sha256 value="2fdac9546984ed686455632d353807dce8b80dbafd63581e998217d9d8d25e75" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-naming-2.0.0-alpha.6.module">
+            <sha256 value="7b2979ff764d403b098403952c87c68483c15859a765ad30a0bd3472b7c5386b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-performance" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-performance-2.0.0-alpha.6.jar">
+            <sha256 value="acd9eedf91ecad47a36fea47f979310c525fe6e532936be9fd3341c0a24cd30f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-performance-2.0.0-alpha.6.module">
+            <sha256 value="a0a69771a12535cdd6f01bb28c83bbb24b56890420aa222c80bfb72e434f7c99" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-potential-bugs" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-potential-bugs-2.0.0-alpha.6.jar">
+            <sha256 value="8bbe2dbfeaf395d1eab0c0a4c1c22e9b9b9a3a12bde51ed7544244abc9039afe" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-potential-bugs-2.0.0-alpha.6.module">
+            <sha256 value="04d9688e3cb66ae67e8969eb6b0419c9554c105af3de0c542c8ed132a8c176df" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-rules-style" version="2.0.0-alpha.6">
+         <artifact name="detekt-rules-style-2.0.0-alpha.6.jar">
+            <sha256 value="3cc055c19fc7b542f5dfe814ce443f41d19c8c24625b2d9a6daeb272d3bf1c37" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-rules-style-2.0.0-alpha.6.module">
+            <sha256 value="ee93fe4370f484f3cd7f0258ef652334b0a5ba7f619736dd7a1a629b4f681f98" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-tooling" version="2.0.0-alpha.6">
+         <artifact name="detekt-tooling-2.0.0-alpha.6.jar">
+            <sha256 value="5ea31725f051d28db19ab33153b565d27d853dd8310720c7357648c3d5d6b721" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-tooling-2.0.0-alpha.6.module">
+            <sha256 value="8d5132be3ab2c51cb1bb9d148284bc7ba0c4589fdaac0b269b882003fb6c0642" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.detekt" name="detekt-utils" version="2.0.0-alpha.6">
+         <artifact name="detekt-utils-2.0.0-alpha.6.jar">
+            <sha256 value="e61a3341c0091d204c4f96d3bfe619724807b698fcb6f105df74b3051a38b474" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="detekt-utils-2.0.0-alpha.6.module">
+            <sha256 value="dc94058bea0c0d10bb0d8c9500ee7e0d702d73984fdae2e51d887eeb7fbd7ca0" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.drewhamilton.poko" name="poko-annotations" version="0.20.1">
+         <artifact name="poko-annotations-0.20.1.module">
+            <sha256 value="af690f9b0d28c5c1cc0a7c2172051f2371979ba3228f2ec1a5e9fd21dcc76345" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.drewhamilton.poko" name="poko-annotations" version="0.23.1">
+         <artifact name="poko-annotations-0.23.1.module">
+            <sha256 value="e88c53baa10e483d5f0e727c2f2655a91486ff127346d126ff17d1199e71a969" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.drewhamilton.poko" name="poko-annotations-jvm" version="0.20.1">
+         <artifact name="poko-annotations-jvm-0.20.1-sources.jar">
+            <sha256 value="705a9bd3cacb16ebc216eeb7b61c5a389d751dc755e10bf2bfaea9ea9cb075f1" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="poko-annotations-jvm-0.20.1.jar">
+            <sha256 value="173fc443f30b8185295c9c9b9401272be84f553e5835e3767c7daafe5be606c9" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="poko-annotations-jvm-0.20.1.module">
+            <sha256 value="c8a162d4c547e3dae7d584bfeae59659a08e9882fbf1904039d0b9b09e530cd0" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="dev.drewhamilton.poko" name="poko-annotations-jvm" version="0.23.1">
+         <artifact name="poko-annotations-jvm-0.23.1.jar">
+            <sha256 value="9042e6da375ffa8e201d349e7ac926d1bab7694a818102c3a6a2f7d6e014bcc8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="poko-annotations-jvm-0.23.1.module">
+            <sha256 value="b47b49bdbd8a035667d68ddd13e960a100522aee03420851b6d923e617166be2" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.apex-dev-tools" name="apex-ls_2.13" version="6.2.0">
+         <artifact name="apex-ls_2.13-6.2.0.jar">
+            <sha256 value="758d8fcd26eb0c837b66d4fade9260f506e048da14ad9d3a1957143cae7735e9" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="apex-ls_2.13-6.2.0.pom">
+            <sha256 value="8f1dc51f2287daec6a5131a54f76df47e9ca60b2b10379a760a4c61fa53905fc" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.apex-dev-tools" name="apex-parser" version="5.2.0">
+         <artifact name="apex-parser-5.2.0.jar">
+            <sha256 value="e8088eb304fbb05717eacdc83d3a23d0fa1c83b9b18432447b300f66ed315e53" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="apex-parser-5.2.0.pom">
+            <sha256 value="a26173214b43199e870d48ed3cd6fe8649026ded769fb712bc818bce37c5e1cd" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.apex-dev-tools" name="outline-parser_2.13" version="2.0.0">
+         <artifact name="outline-parser_2.13-2.0.0.jar">
+            <sha256 value="aae993a5a383829644ee0288ff57cba2efda17da45bdec7357116118f4d9fa37" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="outline-parser_2.13-2.0.0.pom">
+            <sha256 value="5c665bf0e0aaa669c0fc48ea59451229ead966d1ed759ab9d25509d4ef87af61" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.apex-dev-tools" name="sobject-types" version="67.0.0">
+         <artifact name="sobject-types-67.0.0.jar">
+            <sha256 value="4c83965b6f943a2de5123578ba7b82665b0592d79d5ccd4479ccf9c6b03b2fb7" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="sobject-types-67.0.0.pom">
+            <sha256 value="547cb941213ff8b854ce67574362f019ef3bf50ab5c241e84750453ec29e83d8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.apex-dev-tools" name="standard-types" version="67.0.1">
+         <artifact name="standard-types-67.0.1.jar">
+            <sha256 value="f16c39b7229b4ddc0d09811beec777024155010d7092f6f121f7ba0ca41da8a4" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="standard-types-67.0.1.pom">
+            <sha256 value="32f017c5d3d7639ab92181148b542e2acc1440a77652b277d1fb4599908e323d" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.apex-dev-tools" name="vf-parser" version="2.0.0">
+         <artifact name="vf-parser-2.0.0.jar">
+            <sha256 value="643ec98e0500dcb9f7388426deaef1664f83b7b68774c43fe370d5571f695569" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="vf-parser-2.0.0.pom">
+            <sha256 value="d841f518a5aec45f52deb77f1cc0e0fe57343ff87dac27be02ea3de4e1dfab33" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.detekt.sarif4k" name="sarif4k" version="0.6.0">
+         <artifact name="sarif4k-0.6.0.module">
+            <sha256 value="68ae13d1f4014cb8c465474ba3f1a0246016a3455c255e6edee7548f150fa8c5" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="io.github.detekt.sarif4k" name="sarif4k-jvm" version="0.6.0">
+         <artifact name="sarif4k-jvm-0.6.0.module">
+            <sha256 value="2dfe9f7b88f728e1ad485ab9717af06a559e025ecd5f019be8b532e9352b9875" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="io.github.pdvrieze.xmlutil" name="core" version="0.91.3">
+         <artifact name="core-0.91.3.module">
+            <sha256 value="b6fe2b62e61e5ff715643559bddc160190aa781f6df15c89a1bab195ffea1dac" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.pdvrieze.xmlutil" name="core-jvmcommon" version="0.91.3">
+         <artifact name="core-jvmcommon-0.91.3.jar">
+            <sha256 value="420a8e863b8475389690e7953568e176f17f8c6fc4f3f213b84127dcb0f1f574" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="core-jvmcommon-0.91.3.module">
+            <sha256 value="43d1bf786fc2e7f696d466de1461b186997d4e60754efe1b69eac94386591956" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.pdvrieze.xmlutil" name="serialization" version="0.91.3">
+         <artifact name="serialization-0.91.3.module">
+            <sha256 value="e282270f858c4473bbf7d182559232d5f8c7a832a75446e447ac9346763cb9d8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.github.pdvrieze.xmlutil" name="serialization-jvm" version="0.91.3">
+         <artifact name="serialization-jvm-0.91.3.jar">
+            <sha256 value="c8165f1f1b5c2c8c3bba7672429ca3813c1a4ab855dd8ee4086b4a3062b9b4e6" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="serialization-jvm-0.91.3.module">
+            <sha256 value="7735555e6f1775672de15fb04e041fffce46fa494f0ac2190c3cd48e81a2901d" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.methvin" name="directory-watcher" version="0.18.0">
+         <artifact name="directory-watcher-0.18.0.jar">
+            <sha256 value="18f67869b0d31d39512623226220abeedd6bde486d5599e6256eab7975110754" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="directory-watcher-0.18.0.pom">
+            <sha256 value="175fd31a1f0e18b312fdb00b8c2db364dced89bc83413653cf69795a813cf97c" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.methvin" name="directory-watcher-better-files_2.13" version="0.18.0">
+         <artifact name="directory-watcher-better-files_2.13-0.18.0.jar">
+            <sha256 value="839d3d970babacb606bb2f2e8461c2d7c40f6e36920753c41bf9561ba638d128" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="directory-watcher-better-files_2.13-0.18.0.pom">
+            <sha256 value="86c54f0fce6bc2c1931902829891515e02b7e5695ea6dece2f85e37f47b8dfd2" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="io.netty" name="netty-bom" version="4.2.17.Final">
+         <artifact name="netty-bom-4.2.17.Final.pom">
+            <pgp value="0D35D3F60078655126908E8AF3D1600878E85A3D"/>
+         </artifact>
+      </component>
+      <component group="javax.annotation" name="jsr250-api" version="1.0">
+         <artifact name="jsr250-api-1.0.jar">
+            <sha256 value="a1a922d0d9b6d183ed3800dfac01d1e1eb159f0e8c6f94736931c1def54a941f" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+         <artifact name="jsr250-api-1.0.pom">
+            <sha256 value="548b0ef6f04356ef2283af5140d9404f38fd3891a509d468537abf2f9462944d" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="net.bytebuddy" name="byte-buddy-parent" version="1.10.9">
+         <artifact name="byte-buddy-parent-1.10.9.pom">
+            <sha256 value="93d9d380779cd1768c52b4bcee82cbfaedef9a4a30de87ae06b441e1634fd38c" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="net.java.dev.jna" name="jna" version="5.12.1">
+         <artifact name="jna-5.12.1.jar">
+            <sha256 value="91a814ac4f40d60dee91d842e1a8ad874c62197984403d0e3c30d39e55cf53b3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jna-5.12.1.pom">
+            <sha256 value="65ff25849bad859554b50317792f5689adb4529ae4031e9a5246319cb2b85356" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="net.java.dev.jna" name="jna" version="5.9.0">
+         <artifact name="jna-5.9.0.jar">
+            <sha256 value="eafcc780b445434d3c5ae7fa2fb6665de1a7560d537d2c408a8e80cd14d27161" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jna-5.9.0.pom">
+            <sha256 value="6bc8b8459150b59e9598f3dad9ad245a1ef2150d082581017184eb163e592829" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="net.java.dev.jna" name="jna-platform" version="5.9.0">
+         <artifact name="jna-platform-5.9.0.jar">
+            <sha256 value="1903bc6d87f3ab92023957b91f45a9c8eb3515bad030356ce977201e5141b724" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jna-platform-5.9.0.pom">
+            <sha256 value="0bda5d98e4be9261f09cdfaee6fa245988790834d7fcadc8e2fdd93c7d641825" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="net.sf.saxon" name="Saxon-HE" version="12.10">
+         <artifact name="Saxon-HE-12.10.jar">
+            <sha256 value="b571af282f25d7301059f788b9a149aab8b5cdc14ef3d212dc5425d3dcbb9a97" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="Saxon-HE-12.10.pom">
+            <sha256 value="bf33b6583a588dc68610db6b0db390967047093c14533bfbf118be81d7c37b8f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="net.sourceforge.pmd" name="pmd" version="7.28.0">
+         <artifact name="pmd-7.28.0.pom">
+            <sha256 value="34aca4fb555274e31bca9cbf93007abd1fb04d94a0e667f29c543578ed3fe165" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="nl.stokpop.typemapper" name="kotlin-type-mapper-analyzer" version="0.7.1">
+         <artifact name="kotlin-type-mapper-analyzer-0.7.1.jar">
+            <sha256 value="2635bd44388b748286d9e3fb7b6925846a9ea17a045c94699247cbd78850e0e5" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="kotlin-type-mapper-analyzer-0.7.1.module">
+            <sha256 value="2018f5069dc026ab9fcead0b77dbffe55811f195db48d377589e00ea61f9431f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="nl.stokpop.typemapper" name="kotlin-type-mapper-model" version="0.7.1">
+         <artifact name="kotlin-type-mapper-model-0.7.1.jar">
+            <sha256 value="e082e53ee368cbef83473bf19171ec9ba6a15f70fd8ee49f1f5c227b99fde87f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="kotlin-type-mapper-model-0.7.1.module">
+            <sha256 value="e3bbe95aa8b6fa3cc74acdbc1e4d2d1b21e7bf64e51132f5db55b442b56a6864" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.antlr" name="antlr4-master" version="4.13.2">
+         <artifact name="antlr4-master-4.13.2.pom">
+            <sha256 value="0adda026685873f651360178bffc446ceee4833081739e3ae9d6e8f07e8d902a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.antlr" name="antlr4-runtime" version="4.13.2">
+         <artifact name="antlr4-runtime-4.13.2.jar">
+            <sha256 value="dd3e8a13a2d669bf84fb8d834de35ce4875f27157698d206241ec8488aadcaf7" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="antlr4-runtime-4.13.2.pom">
+            <sha256 value="03ce07a2796c511b0c94dc14fd86ccdd6e3828c57967ad2383de304e0d11ba79" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache" name="apache" version="21">
+         <artifact name="apache-21.pom">
+            <sha256 value="af10c108da014f17cafac7b52b2b4b5a3a1c18265fa2af97a325d9143537b380" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.apache" name="apache" version="30">
+         <artifact name="apache-30.pom">
+            <sha256 value="63dd4a393a9c0dfcb314efe83871a41d243bc8d200cbc7f2d197f30da78239d8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache" name="apache" version="35">
+         <artifact name="apache-35.pom">
+            <sha256 value="ea297dcd114136e8b8e8b630230d52a76c2fc69f6c5db25d672b1857000728b8" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache" name="apache" version="40">
+         <artifact name="apache-40.pom">
+            <sha256 value="9c79f575a59ab5b622f591169411a4fdcfab71f8dc0440beaed87ac6b9b941f7" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.commons" name="commons-lang3" version="3.14.0">
+         <artifact name="commons-lang3-3.14.0.jar">
+            <sha256 value="7b96bf3ee68949abb5bc465559ac270e0551596fa34523fddf890ec418dde13c" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="commons-lang3-3.14.0.pom">
+            <sha256 value="110438863bad37c28f906bf87016e38c7a8c758ba321e09d11dc5a2363a8e79e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.commons" name="commons-lang3" version="3.20.0">
+         <artifact name="commons-lang3-3.20.0.jar">
+            <sha256 value="69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="commons-lang3-3.20.0.pom">
+            <sha256 value="7ca83b2709c1e7a9e03b576cd41422190379489a80866e542f8c8b955411a2aa" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.commons" name="commons-parent" version="51">
+         <artifact name="commons-parent-51.pom">
+            <pgp value="D6F1BC78607808EC8E9F69437A8860944FAD5F62"/>
+         </artifact>
+      </component>
+      <component group="org.apache.commons" name="commons-parent" version="64">
+         <artifact name="commons-parent-64.pom">
+            <sha256 value="6f19638994e8357b4ed734696f992057efaafa1235673998133299798e2ccddb" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.commons" name="commons-parent" version="92">
+         <artifact name="commons-parent-92.pom">
+            <sha256 value="94f6c027b15f6402995dd1b2c7ea35bfe1ebc88b6832b3134368b41998721953" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.commons" name="commons-text" version="1.9">
+         <artifact name="commons-text-1.9.jar">
+            <sha256 value="0812f284ac5dd0d617461d9a2ab6ac6811137f25122dfffd4788a4871e732d00" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="commons-text-1.9.pom">
+            <sha256 value="9f9216cfc944dca782e6311d62757fd77164fe67da29b58f015687fa09f44050" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.groovy" name="groovy" version="5.1.2">
+         <artifact name="groovy-5.1.2.jar">
+            <sha256 value="30aa747e57031b3936f8fb873919f828583c9edd74a997e984bfba87d7d7e84d" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="groovy-5.1.2.module">
+            <sha256 value="e5e3c4d8013719d8755f477341b8af3c8922562cd699ea4a1fa6560bfe0a6d31" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.groovy" name="groovy-bom" version="5.1.2">
+         <artifact name="groovy-bom-5.1.2.module">
+            <sha256 value="85dea860660eb19026fda489cd5cb672cedb00f8a350561535584606aeb13fb3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="groovy-bom-5.1.2.pom">
+            <sha256 value="4de395dea59ad2d47f329d3dfb6d53de43eff5fcd9516ab551a68bf8e8adb97c" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.maven" name="maven" version="3.6.3">
+         <artifact name="maven-3.6.3.pom">
+            <sha256 value="d2d86245ea66149bc14d2dd72bbb961f964dd658b809a0573252c06531eeec16" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.maven" name="maven-model" version="3.6.3">
+         <artifact name="maven-model-3.6.3.jar">
+            <sha256 value="17cef1f58e146ef0d7d9e96b3b92d98a1d6fd7d2b3288ba538e8ff1e0d9160cf" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="maven-model-3.6.3.pom">
+            <sha256 value="7c720e8cb03d285c71cd6e334d9c9e596062bdd310ee0ad15f5c479a993154f0" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.bouncycastle" name="bcpg-jdk18on" version="1.84">
+         <artifact name="bcpg-jdk18on-1.84.jar">
+            <sha256 value="c0e6303a0d7589040f400950ecee87a14b81312e84ed15e5390ebb0c4566ddab" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="bcpg-jdk18on-1.84.pom">
+            <sha256 value="242b539c62307360866140fd6f728eb7b011a854ad45ff4367dc8352d3a19e30" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.bouncycastle" name="bcpkix-jdk18on" version="1.84">
+         <artifact name="bcpkix-jdk18on-1.84.jar">
+            <sha256 value="c87f16ed9e5ec61bc94151e9f3646ac44e50cd448121ce84367fa4b7ec7ec1bb" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="bcpkix-jdk18on-1.84.pom">
+            <sha256 value="c1281ed5eaf8f3e405557e7a5205cb6f3cdf753f84de9b1a815c75ebdeb9992a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.bouncycastle" name="bcprov-jdk18on" version="1.84">
+         <artifact name="bcprov-jdk18on-1.84.jar">
+            <sha256 value="64d6c5a6121fcd927152dd182cbed39afe0fda641a970d9bcc0c9cb1858b2731" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="bcprov-jdk18on-1.84.pom">
+            <sha256 value="ce7abb4a91ba5d2a73fdf17a3df4762e3605a0392cc7983ef2f1ae16cd384cc3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.bouncycastle" name="bcutil-jdk18on" version="1.84">
+         <artifact name="bcutil-jdk18on-1.84.jar">
+            <sha256 value="b374e16963421fb9cfb01cc20d7ad8fd2f8b8188e3eef0ec0a8965e245f7619a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="bcutil-jdk18on-1.84.pom">
+            <sha256 value="0b0cb81a65ee1737d51286350a9e56489336b8f9908198febd0494243eea2978" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.codehaus.groovy" name="groovy" version="3.0.21">
+         <artifact name="groovy-3.0.21.jar">
+            <sha256 value="5cf3730c0c2c15c293f7750dd7114ed27a671fc940165bbae0378a281f5b2d5e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="groovy-3.0.21.pom">
+            <sha256 value="b8e9e8a5e2462d2fcc146ce41da96079b8931e70db3eab9d59d689863d096b17" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.codehaus.groovy" name="groovy-bom" version="3.0.21">
+         <artifact name="groovy-bom-3.0.21.pom">
+            <sha256 value="92cc36affd20f568b5092c0b94ecf585ddeb0a281b6c8ba7256570bb185d6534" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.codehaus.woodstox" name="stax2-api" version="4.3.0">
+         <artifact name="stax2-api-4.3.0.pom">
+            <sha256 value="8588b8871817e28e74f647e41511d00bdf3f93304463f746b25659f283daf229" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.danilopianini.git-sensitive-semantic-versioning" name="org.danilopianini.git-sensitive-semantic-versioning.gradle.plugin" version="7.3.0">
+         <artifact name="org.danilopianini.git-sensitive-semantic-versioning.gradle.plugin-7.3.0.pom">
+            <sha256 value="b676d0ca63168c10fba77f29b4f14790ac3c5873500734e59834a8b5c2052242" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.danilopianini.gradle-kotlin-qa" name="org.danilopianini.gradle-kotlin-qa.gradle.plugin" version="1.10.2">
+         <artifact name="org.danilopianini.gradle-kotlin-qa.gradle.plugin-1.10.2.pom">
+            <sha256 value="33a0c3b97e96baf597d6cd4ccd4d85a6f0939b74e7e7a8ae3301a6f25643c56b" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.danilopianini.gradle-pre-commit-git-hooks" name="org.danilopianini.gradle-pre-commit-git-hooks.gradle.plugin" version="2.1.27">
+         <artifact name="org.danilopianini.gradle-pre-commit-git-hooks.gradle.plugin-2.1.27.pom">
+            <sha256 value="eaabc4c74281ed47f5021db4658fb31b4ca71b38bf5c70572cdde35a515ac798" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.danilopianini.multi-jvm-test-plugin" name="org.danilopianini.multi-jvm-test-plugin.gradle.plugin" version="4.5.11">
+         <artifact name="org.danilopianini.multi-jvm-test-plugin.gradle.plugin-4.5.11.pom">
+            <sha256 value="d151e6805885e80c5683c62251e7554c17c12c16b9ef4f09a46103f5f6135eef" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.danilopianini.publish-on-central" name="org.danilopianini.publish-on-central.gradle.plugin" version="9.3.3">
+         <artifact name="org.danilopianini.publish-on-central.gradle.plugin-9.3.3.pom">
+            <sha256 value="819881746336817165508c23c9ddef102161d09b6deeea8b78b3a765813b13c4" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.gradle.plugin" name="compatibility-plugin" version="1.1.0">
+         <artifact name="compatibility-plugin-1.1.0.jar">
+            <sha256 value="265babc477a39dd4d7919467a301a0cd716e39dc86de3bf163efdf8afd42a6b1" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="compatibility-plugin-1.1.0.module">
+            <sha256 value="bbd595a53d968caf54c637e47860cc8d1f9ccc85dd0041d59e76bfee74e344eb" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.gradle.toolchains.foojay-resolver-convention" name="org.gradle.toolchains.foojay-resolver-convention.gradle.plugin" version="1.0.0">
+         <artifact name="org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-1.0.0.pom">
+            <sha256 value="f133249a18754ae6a1d2701d00d849b1afba7b0683ddb5fc1b18a70071cec2fa" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.jacoco" name="org.jacoco.build" version="0.8.15">
+         <artifact name="org.jacoco.build-0.8.15.pom">
+            <sha256 value="3a2c89f80c2ab9caf1b403a62da4bcbd909ee52ea53747391267a5cdc968c123" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.javassist" name="javassist" version="3.26.0-GA">
+         <artifact name="javassist-3.26.0-GA.jar">
+            <sha256 value="ca5625874ff0a34f2422173a511b33c225218c146a3c961b18940efff430462d" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="javassist-3.26.0-GA.pom">
+            <sha256 value="f456c4f92b56a329830e3b1123b8bdd6f569172a66976361f7a0044395a28317" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains" name="annotations" version="13.0">
+         <artifact name="annotations-13.0.jar">
+            <sha256 value="ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="annotations-13.0.pom">
+            <sha256 value="965aeb2bedff369819bdde1bf7a0b3b89b8247dd69c88b86375d76163bb8c397" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains" name="markdown" version="0.7.10">
+         <artifact name="markdown-0.7.10.module">
+            <sha256 value="146505700008b46137e62d1a55d3f1ddfda0a41ed7a14e102951351e219f9543" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains" name="markdown-jvm" version="0.7.10">
+         <artifact name="markdown-jvm-0.7.10.jar">
+            <sha256 value="41ddccb019905885ed50b1821da48b00b8787be7b485697aeb66b5c0ac46e02e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="markdown-jvm-0.7.10.module">
+            <sha256 value="c6e0e9cfc6edbbd92836a98a717e2f9765ddc349256856cd67059f5953f1f643" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.dokka" name="dokka-core" version="2.3.0">
+         <artifact name="dokka-core-2.3.0.module">
+            <sha256 value="07ced571bfc52b3861005b8f32c5b3b19d9147706994bd388294fe1ee75ba756" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.dokka" name="org.jetbrains.dokka.gradle.plugin" version="2.3.0">
+         <artifact name="org.jetbrains.dokka.gradle.plugin-2.3.0.pom">
+            <sha256 value="d17dddaf59e7f1c8c79e4c214c0d8d59cf15e4de7c28460cb2c437cde74c6067" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlin" name="kotlin-build-tools-api" version="2.4.21">
+         <artifact name="kotlin-build-tools-api-2.4.21.pom">
+            <sha256 value="4b909e42d55242520278d5397eca1edd58921fe128942eeff95a6da279c2eb27" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlin" name="kotlin-compiler-runner" version="2.4.21">
+         <artifact name="kotlin-compiler-runner-2.4.21.pom">
+            <sha256 value="619d17c885321949eaa167af0842cad8f7aa83a4a9ca1051e5de04d11a6c0f40" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlin" name="kotlin-daemon-client" version="2.4.21">
+         <artifact name="kotlin-daemon-client-2.4.21.pom">
+            <sha256 value="c2f18065fa18f5e92eff14f34029e4f70052011070655120796adbce7167ad65" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlin" name="kotlin-gradle-plugins-bom" version="2.4.21">
+         <artifact name="kotlin-gradle-plugins-bom-2.4.21.pom">
+            <sha256 value="624c0c869b3fcf1665afec9c5c51a807be0a8c983931ebb188548ddcdb055780" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlin" name="kotlin-stdlib" version="2.4.21">
+         <artifact name="kotlin-stdlib-2.4.21.module">
+            <sha256 value="03b0df67c0cd74a948a45c5b03c4bbcfb31ab9b9879fb380adf7c187b6594b7f" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlin" name="kotlin-tooling-core" version="2.4.21">
+         <artifact name="kotlin-tooling-core-2.4.21.pom">
+            <sha256 value="b26b1cb6480001519d4650586cdc6054ea2d2d486ff332431c543eb8f76f41ce" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlin.jvm" name="org.jetbrains.kotlin.jvm.gradle.plugin" version="2.4.21">
+         <artifact name="org.jetbrains.kotlin.jvm.gradle.plugin-2.4.21.pom">
+            <sha256 value="c250047db1cbab6f0d801c44615172892bd3892aa9bc9cc8ef9ecaa4149fda67" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-coroutines-bom" version="1.10.2">
+         <artifact name="kotlinx-coroutines-bom-1.10.2.pom">
+            <sha256 value="faf0c6538e53ddc0499a63664d8e763c216580b2e18e722ccbdf1b431a6afe26" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-coroutines-bom" version="1.11.0">
+         <artifact name="kotlinx-coroutines-bom-1.11.0.pom">
+            <sha256 value="f65860bce58a2bfadf05fdc516d38333421f0e387fef87e24449c0394c80d254" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-coroutines-bom" version="1.7.3">
+         <artifact name="kotlinx-coroutines-bom-1.7.3.pom">
+            <sha256 value="4e5d1900e6379ef3f5970d04a8f30529adc82f859e8cc107c21ce8149ef666c4" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-coroutines-bom" version="1.8.0">
+         <artifact name="kotlinx-coroutines-bom-1.8.0.pom">
+            <sha256 value="1239e9dbe1397cd5971342956b2511bc3ace7b641842e4372a088dcfa8b9ad55" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-coroutines-core" version="1.7.3">
+         <artifact name="kotlinx-coroutines-core-1.7.3.module">
+            <sha256 value="7fb162396594ec28e1b6a4411b457949a7670f5e12019176774e1fd6b9471bbf" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-coroutines-core-jvm" version="1.8.0">
+         <artifact name="kotlinx-coroutines-core-jvm-1.8.0.module">
+            <sha256 value="ff6a22da40040938751db0ae21177e76517dbf126a76796f5426727bf76c1228" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-serialization-bom" version="1.11.0">
+         <artifact name="kotlinx-serialization-bom-1.11.0.pom">
+            <sha256 value="3be221b6da86dcda51cac6c4b2404b89e95ab09cc8d06a05689be2ef36735dec" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-serialization-bom" version="1.6.0">
+         <artifact name="kotlinx-serialization-bom-1.6.0.pom">
+            <sha256 value="6ca648753b81e4ee0bf7f376c0636b78cafaa3b0716c1ca45ccd00cd94977477" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-serialization-core" version="1.11.0">
+         <artifact name="kotlinx-serialization-core-1.11.0.module">
+            <sha256 value="4e011406f2c2285a5a9ba8c3b6471ac168f6e82af82b1a93b71a0731d270364e" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-serialization-core-jvm" version="1.11.0">
+         <artifact name="kotlinx-serialization-core-jvm-1.11.0.module">
+            <sha256 value="d8bee6e8a51d7c169bd6060abbc6b2d4e7bc419a265cd705d47824b83f1bd0b6" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-serialization-json" version="1.11.0">
+         <artifact name="kotlinx-serialization-json-1.11.0.module">
+            <sha256 value="9316b64e1d0de0a8c74134b460916dcf6d19e627941b4c4eeb63e07e907111af" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jetbrains.kotlinx" name="kotlinx-serialization-json-jvm" version="1.11.0">
+         <artifact name="kotlinx-serialization-json-jvm-1.11.0.module">
+            <sha256 value="44ce6b756f93c90ac3da73f35ed0ab036f43b73f57f3563ccac9e152f411272d" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jline" name="jline-native" version="3.29.0">
+         <artifact name="jline-native-3.29.0.jar">
+            <sha256 value="19cfcc9d3c78a1c6cfe4c6c9599f16a657e4bf8da43940fc4b875373236dc258" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jline-native-3.29.0.pom">
+            <sha256 value="5825548c79a919b6b1d8b7c0904be72a1de43e84ab5525923c2f91279f38dc83" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.jline" name="jline-parent" version="3.29.0">
+         <artifact name="jline-parent-3.29.0.pom">
+            <sha256 value="7922efd3d870a7d7ae03b196c300e35c5de0228e59a5b012aea641e36d79928e" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.jline" name="jline-terminal" version="3.29.0">
+         <artifact name="jline-terminal-3.29.0.jar">
+            <sha256 value="fd68a98b32b1132035c62102e5df0b0fdc358e7c87a9f876ce7071450b4d10da" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jline-terminal-3.29.0.pom">
+            <sha256 value="7bfa6055d005e2c8fe4a6efc692ae6efd7f543e3940fb55ecca09d58c78cb0fe" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.jlleitschuh.gradle" name="ktlint-gradle" version="14.2.0">
+         <artifact name="ktlint-gradle-14.2.0.jar">
+            <sha256 value="58cc481b07bbadd75fd7e73cec34b5773c29d1633c256f2a23e6e678047278dc" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+         <artifact name="ktlint-gradle-14.2.0.module">
+            <sha256 value="782d173e11496d2414f05190c864f78775f02adb06899cec2feef6d0b7b077b4" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.jsoup" name="jsoup" version="1.23.2">
+         <artifact name="jsoup-1.23.2.jar">
+            <sha256 value="e9d8c856856680427f096d156f02a414289985c930998fcb519ce5be39b42003" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jsoup-1.23.2.pom">
+            <sha256 value="3ff28beafd484e9c345e0749d697d2aa31f29ace54b5d4da4e8375e6d8fe1802" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.junit" name="junit-bom" version="5.14.3">
+         <artifact name="junit-bom-5.14.3.pom">
+            <sha256 value="08a02856e487c9357f9b29e38745f8ae805848111e72d15aad0352338f1632e1" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.junit" name="junit-bom" version="6.1.3">
+         <artifact name="junit-bom-6.1.3.pom">
+            <sha256 value="a9000043610a3e90c852e779a6b1a8eb724a9f312cf5f7ddd57862b010c65dc8" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.mockito" name="mockito-bom" version="4.11.0">
+         <artifact name="mockito-bom-4.11.0.pom">
+            <pgp value="147B691A19097624902F4EA9689CBE64F4BC997F"/>
+         </artifact>
+      </component>
+      <component group="org.ow2" name="ow2" version="1.5.1">
+         <artifact name="ow2-1.5.1.pom">
+            <sha256 value="321ddbb7ee6fe4f53dea6b4cd6db74154d6bfa42391c1f763b361b9f485acf05" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.ow2.asm" name="asm-bom" version="9.10.1">
+         <artifact name="asm-bom-9.10.1.pom">
+            <sha256 value="709472d69cf785d4b679eee0e6e0575d4b104476ddf35265ef1117e73c129cd4" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.portable-scala" name="portable-scala-reflect_2.13" version="1.1.3">
+         <artifact name="portable-scala-reflect_2.13-1.1.3.jar">
+            <sha256 value="920f62979293069cf721865f931e42f9f7b0b2720ee9f6a9ddff76a19ecf8d4e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="portable-scala-reflect_2.13-1.1.3.pom">
+            <sha256 value="0501f0ba13d7b3ff16c32e2888257201c98db684c7f48b377518705681314c9b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.reflections" name="reflections" version="0.9.12">
+         <artifact name="reflections-0.9.12.jar">
+            <sha256 value="d168f58d32f2ae7ac5a8d5d9092adeee526c604b41125dcb45eea877960a99cf" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="reflections-0.9.12.pom">
+            <sha256 value="626969f40dd5333580b8afd91211bc8b69e37f7f50c1995ae8f93aef50e1ac68" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.scala-js" name="scalajs-stubs_2.13" version="1.0.0">
+         <artifact name="scalajs-stubs_2.13-1.0.0.jar">
+            <sha256 value="60a58e75030081111da2e96e70140e6e370f2d1db7a353fe065b62eb757f82e3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="scalajs-stubs_2.13-1.0.0.pom">
+            <sha256 value="17fc7077237b83951f0e1ad1ab8d04b529fa17e2cf49f8fee5a4b04c0292af00" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="jul-to-slf4j" version="1.7.36">
+         <artifact name="jul-to-slf4j-1.7.36.jar">
+            <sha256 value="9e641fb142c5f0b0623d6222c09ea87523a41bf6bed48ac79940724010b989de" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jul-to-slf4j-1.7.36.pom">
+            <sha256 value="99ff5340c4642a30829d3d98253f123e7a3ef573483164477c88d89d7e6586b7" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="slf4j-api" version="1.7.36">
+         <artifact name="slf4j-api-1.7.36.jar">
+            <sha256 value="d3ef575e3e4979678dc01bf1dcce51021493b4d11fb7f1be8ad982877c16a1c0" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="slf4j-api-1.7.36.pom">
+            <sha256 value="fb046a9c229437928bb11c2d27c8b5d773eb8a25e60cbd253d985210dedc2684" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="slf4j-api" version="2.0.18">
+         <artifact name="slf4j-api-2.0.18.jar">
+            <sha256 value="44508fd1576500688c790b190acdd16fec4f8c79a3e0b900afd70503cf055f55" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="slf4j-api-2.0.18.pom">
+            <sha256 value="6c2c7f2c02774cc2b7b619fbd2df7873cdad29718926e44754b87f70d1eb43cb" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="slf4j-api" version="2.0.7">
+         <artifact name="slf4j-api-2.0.7.jar">
+            <sha256 value="5d6298b93a1905c32cda6478808ac14c2d4a47e91535e53c41f7feeb85d946f4" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="slf4j-api-2.0.7.pom">
+            <sha256 value="2d403ccf0e0a02d5c1a8667b0e2a33c8dfc6038ab287b9671dd681c205267981" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="slf4j-bom" version="2.0.18">
+         <artifact name="slf4j-bom-2.0.18.pom">
+            <sha256 value="9219aab601575126c4e66e1331eb2b0c6c17a330ac4d5a07e3cd11d580a0c12d" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="slf4j-parent" version="1.7.36">
+         <artifact name="slf4j-parent-1.7.36.pom">
+            <sha256 value="bb388d37fbcdd3cde64c3cede21838693218dc451f04040c5df360a78ed7e812" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="slf4j-parent" version="2.0.18">
+         <artifact name="slf4j-parent-2.0.18.pom">
+            <sha256 value="0b3896bedad2c9ed9697edcbea1da0c54cd238a723583a81358a83bfb782e9fa" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="slf4j-parent" version="2.0.7">
+         <artifact name="slf4j-parent-2.0.7.pom">
+            <sha256 value="c182bb36cd3af1c93c1603cdfefe7889157db30ba8b584f4a44535fcd22e45e7" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.slf4j" name="slf4j-simple" version="1.7.36">
+         <artifact name="slf4j-simple-1.7.36.jar">
+            <sha256 value="2f39bed943d624dfa8f4102d0571283a10870b6aa36f197a8a506f147010c10f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="slf4j-simple-1.7.36.pom">
+            <sha256 value="c56b80a0a6bea2a0463e70d0892ae338a9e507e486767a520453409812058d1b" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.snakeyaml" name="snakeyaml-engine" version="2.10">
+         <artifact name="snakeyaml-engine-2.10.jar">
+            <sha256 value="c99d9fd66c7c251d881a9cd95089b7c8044c29a1b02983d7036981bd4354ec37" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="snakeyaml-engine-2.10.pom">
+            <sha256 value="56142ca298988cf64da65ae2bdc19834921d738d75ab23761a8fac4b5f583149" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.sonatype.oss" name="oss-parent" version="7">
+         <artifact name="oss-parent-7.pom">
+            <sha256 value="b51f8867c92b6a722499557fc3a1fdea77bdf9ef574722fe90ce436a29559454" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.sonatype.oss" name="oss-parent" version="9">
+         <artifact name="oss-parent-9.pom">
+            <sha256 value="fb40265f982548212ff82e362e59732b2187ec6f0d80182885c14ef1f982827a" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.xmlresolver" name="xmlresolver" version="5.3.3">
+         <artifact name="xmlresolver-5.3.3-data.jar">
+            <sha256 value="b0c487ad2f3e558be8d829c916d2458d10aca6a5bafa7a4d0524b70845e48a5c" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="xmlresolver-5.3.3.jar">
+            <sha256 value="1fe4d5b92f708dcdb82dbce12919e0171e6b5ca62c6dca6220483625098feb5f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="xmlresolver-5.3.3.module">
+            <sha256 value="0de8a50604391b65039c8ffa3f141189227ec79ac53323e13e2ba7288cb79e8e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.yaml" name="snakeyaml" version="1.28">
+         <artifact name="snakeyaml-1.28.jar">
+            <sha256 value="35446a1421435d45e4c6ac0de3b5378527d5cc2446c07183e24447730ce1fffa" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="snakeyaml-1.28.pom">
+            <sha256 value="690f16264e92b31ad5d02f9e7f9fc5063b9aa79bb2debae68956c5c1f31bbb5e" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="pl.droidsonroids.gradle.jacoco" name="pl.droidsonroids.gradle.jacoco" version="1.0.12">
+         <artifact name="pl.droidsonroids.gradle.jacoco-1.0.12.jar">
+            <sha256 value="66f2270c30fb42ae52a11e6df3b5b3a57be41c484c7c0f5da95a1af04ac1c258" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+         <artifact name="pl.droidsonroids.gradle.jacoco-1.0.12.module">
+            <sha256 value="d3a91ec6cee74b5ee4dd29fd5aa9b52ae4e80c77a551a2e0f990f4946c21c64b" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="pl.droidsonroids.jacoco.testkit" name="pl.droidsonroids.jacoco.testkit.gradle.plugin" version="1.0.12">
+         <artifact name="pl.droidsonroids.jacoco.testkit.gradle.plugin-1.0.12.pom">
+            <sha256 value="f4999efe5261ea3467c87be125f9c231b2e6a1199ed5ea6e0c996f39ddd39106" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+   </components>
+</verification-metadata>
