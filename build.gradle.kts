@@ -86,8 +86,8 @@ tasks.withType<Test>().configureEach {
 
 signing {
     if (System.getenv()["CI"].equals("true", ignoreCase = true)) {
-        val signingKey: String? by project
-        val signingPassword: String? by project
+        val signingKey = project.findProperty("signingKey")?.toString()
+        val signingPassword = project.findProperty("signingPassword")?.toString()
         useInMemoryPgpKeys(signingKey, signingPassword)
     }
 }
