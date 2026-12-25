@@ -123,7 +123,7 @@ publishOnCentral {
 gradlePlugin {
     plugins {
         website = info.website
-        vcsUrl= info.vcsUrl
+        vcsUrl = info.vcsUrl
         create("") {
             id = "$group.${project.name}"
             displayName = info.longName
