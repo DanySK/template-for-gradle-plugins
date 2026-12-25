@@ -4,11 +4,31 @@ on:
   workflow_dispatch:
 
 jobs:
+  compute-exclusions:
+    runs-on: ubuntu-slim
+    outputs:
+      exclude: ${{ steps.macos.outputs.exclude || '[]' }}
+    steps:
+      - name: Checkout
+        if: github.ref != 'refs/heads/master'
+        uses: actions/checkout@v7.0.1
+      - name: Exclude macOS outside master
+        id: macos
+        if: github.ref != 'refs/heads/master'
+        run: |
+          exclude=$(
+            grep -oE 'macos-[0-9.]+' .github/workflows/build-and-deploy.yml |
+              jq -cnR '[inputs] | unique | map({ os: . })'
+          )
+          echo "exclude=$exclude" >> "$GITHUB_OUTPUT"
   build:
+    needs:
+      - compute-exclusions
     strategy:
       fail-fast: false
       matrix:
         os: [ windows-2025, macos-26, ubuntu-26.04 ]
+        exclude: ${{ fromJSON(needs.compute-exclusions.outputs.exclude) }}
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout
@@ -91,6 +111,7 @@ jobs:
     needs:
       - release
       - build
+      - compute-exclusions
     if: always()
     steps:
       - name: Verify that every job succeeded or was skipped
