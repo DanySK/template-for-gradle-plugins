@@ -1,3 +1,34 @@
+## [2.1.21](https://github.com/DanySK/template-for-gradle-plugins/compare/2.1.20...2.1.21) (2026-12-26)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#1700](https://github.com/DanySK/template-for-gradle-plugins/issues/1700)) ([7e68f36](https://github.com/DanySK/template-for-gradle-plugins/commit/7e68f36f7fd669a31274b75f89c1ab1ecfe22584))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1695](https://github.com/DanySK/template-for-gradle-plugins/issues/1695)) ([5fa9f8a](https://github.com/DanySK/template-for-gradle-plugins/commit/5fa9f8abda7d9ab5c018af3e3b610f18cd0deded))
+* **deps:** update node.js to 26.14 ([#1694](https://github.com/DanySK/template-for-gradle-plugins/issues/1694)) ([a074bfd](https://github.com/DanySK/template-for-gradle-plugins/commit/a074bfd33ca41103cc51693de03450069a19340c))
+* **deps:** update node.js to 26.15 ([#1699](https://github.com/DanySK/template-for-gradle-plugins/issues/1699)) ([9349e3f](https://github.com/DanySK/template-for-gradle-plugins/commit/9349e3f4e2a0da30d15ab7aab1eae54565330944))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1696](https://github.com/DanySK/template-for-gradle-plugins/issues/1696)) ([36bcac8](https://github.com/DanySK/template-for-gradle-plugins/commit/36bcac8ff9b83a71be922c57b4be67f892e46c4b))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#1698](https://github.com/DanySK/template-for-gradle-plugins/issues/1698)) ([fbb5092](https://github.com/DanySK/template-for-gradle-plugins/commit/fbb509253074f7ad1fa9e9d9f5d4c0cb2fdfaeab))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#1692](https://github.com/DanySK/template-for-gradle-plugins/issues/1692)) ([78d61c6](https://github.com/DanySK/template-for-gradle-plugins/commit/78d61c694ba021f5df4473bfa777fffbd7e4dd52))
+* **deps:** update plugin publishoncentral to v9.4.0 ([#1702](https://github.com/DanySK/template-for-gradle-plugins/issues/1702)) ([1c56945](https://github.com/DanySK/template-for-gradle-plugins/commit/1c569453d9aebe57d7652cffea023e7c940ed672))
+
+### Build and continuous integration
+
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.1.0 ([#1704](https://github.com/DanySK/template-for-gradle-plugins/issues/1704)) ([01f8f07](https://github.com/DanySK/template-for-gradle-plugins/commit/01f8f075ebd8f8204e8484e811d99f4340aa9daf))
+* fail the final check when a required job is cancelled ([3206635](https://github.com/DanySK/template-for-gradle-plugins/commit/3206635b4a3547aab1fe59a0117f255cf59975bf))
+* replace deprecated project property delegates with `findProperty` ([429bfa4](https://github.com/DanySK/template-for-gradle-plugins/commit/429bfa48f93479f26f68b48ad9466657caa35e2f))
+* run macOS builds only on master ([be8ad51](https://github.com/DanySK/template-for-gradle-plugins/commit/be8ad5138e34ac91f974498a1bee9ab4ab55e425))
+* use the vcs string to feed the vcs url ([e7f6b13](https://github.com/DanySK/template-for-gradle-plugins/commit/e7f6b13e1b479ab0d850a5e49b0143cb6b6f016f))
+
+### General maintenance
+
+* ignore the kotlin cache ([50c920c](https://github.com/DanySK/template-for-gradle-plugins/commit/50c920cb7b6f8845c83ce339634f6a9185c88b53))
+* update IDEA config files ([55eb394](https://github.com/DanySK/template-for-gradle-plugins/commit/55eb3946c574a1fadee74439b087a957cd7cb7d6))
+
+### Style improvements
+
+* prefer `entries` over `values()` over the enums ([8d88d55](https://github.com/DanySK/template-for-gradle-plugins/commit/8d88d5513817360e19f2b0de43ec84388112e200))
+* reformat the build file ([e56da31](https://github.com/DanySK/template-for-gradle-plugins/commit/e56da3102b0b276cdbf41fcca5f04d37ff8e699a))
+
 ## [2.1.20](https://github.com/DanySK/template-for-gradle-plugins/compare/2.1.19...2.1.20) (2026-12-03)
 
 ### Dependency updates
