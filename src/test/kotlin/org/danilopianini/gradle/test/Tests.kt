@@ -49,11 +49,11 @@ class Tests : StringSpec({
                 .run { if (test.expectation.failure.isEmpty()) build() else buildAndFail() }
             println(result.tasks)
             println(result.output)
-            test.expectation.output_contains.forEach { result.output shouldContain it }
-            test.expectation.output_doesnt_contain.forEach { result.output shouldNotContain it }
+            test.expectation.outputContains.forEach { result.output shouldContain it }
+            test.expectation.outputDoesntContain.forEach { result.output shouldNotContain it }
             test.expectation.success.forEach { result.outcomeOf(it) shouldBe TaskOutcome.SUCCESS }
             test.expectation.failure.forEach { result.outcomeOf(it) shouldBe TaskOutcome.FAILED }
-            test.expectation.file_exists.forEach {
+            test.expectation.fileExists.forEach {
                 val file = File("${testFolder.absolutePathString()}/${it.name}").apply {
                     shouldExist()
                     shouldBeAFile()
