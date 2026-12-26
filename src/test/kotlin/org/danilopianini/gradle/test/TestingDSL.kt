@@ -1,5 +1,6 @@
 package org.danilopianini.gradle.test
 
+import com.fasterxml.jackson.annotation.JsonProperty
 import com.uchuhimo.konf.ConfigSpec
 import java.io.File
 import org.apache.commons.lang3.StringUtils
@@ -19,13 +20,15 @@ data class Configuration(
     val options: List<String> = emptyList(),
 )
 
-@Suppress("ConstructorParameterNaming")
 data class Expectation(
-    val file_exists: List<ExistingFile> = emptyList(),
+    @param:JsonProperty("file_exists")
+    val fileExists: List<ExistingFile> = emptyList(),
     val success: List<String> = emptyList(),
     val failure: List<String> = emptyList(),
-    val output_contains: List<String> = emptyList(),
-    val output_doesnt_contain: List<String> = emptyList(),
+    @param:JsonProperty("output_contains")
+    val outputContains: List<String> = emptyList(),
+    @param:JsonProperty("output_doesnt_contain")
+    val outputDoesntContain: List<String> = emptyList(),
 )
 
 enum class Permission(
