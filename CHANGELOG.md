@@ -1,3 +1,17 @@
+## [2.1.22](https://github.com/DanySK/template-for-gradle-plugins/compare/2.1.21...2.1.22) (2026-12-26)
+
+### Dependency updates
+
+* **core-deps:** update dokka to 2.3.1, kotest to 6.3.0, and kotlin to 2.5.0 ([#1706](https://github.com/DanySK/template-for-gradle-plugins/issues/1706)) ([6131d3c](https://github.com/DanySK/template-for-gradle-plugins/commit/6131d3cd1ed6e320c74eef5753762cf25755f13b))
+
+### Documentation
+
+* write a better README.md ([d4e2c1e](https://github.com/DanySK/template-for-gradle-plugins/commit/d4e2c1e6b0f2c1a0f66ccfa62b8562f09ea746d9))
+
+### Tests
+
+* use camelCase names in the testing DSL ([#1705](https://github.com/DanySK/template-for-gradle-plugins/issues/1705)) ([406fb7f](https://github.com/DanySK/template-for-gradle-plugins/commit/406fb7fece8aa9ddf62114850301b5b54b030365))
+
 ## [2.1.21](https://github.com/DanySK/template-for-gradle-plugins/compare/2.1.20...2.1.21) (2026-12-26)
 
 ### Dependency updates
